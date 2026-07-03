@@ -6,8 +6,12 @@
 [![CI](https://github.com/TwistTheoryGames/testpick/actions/workflows/ci.yml/badge.svg)](https://github.com/TwistTheoryGames/testpick/actions/workflows/ci.yml)
 [![node](https://img.shields.io/node/v/testpick.svg)](https://www.npmjs.com/package/testpick)
 [![license](https://img.shields.io/npm/l/testpick.svg)](./LICENSE)
+[![website](https://img.shields.io/badge/website-devtoolshq.net%2Ftestpick-16a34a)](https://devtoolshq.net/testpick/)
 
 **Run only the tests your diff can actually break.**
+
+> **Website:** [devtoolshq.net/testpick](https://devtoolshq.net/testpick/) — overview,
+> feature tour, and FAQ for coverage-based test selection with Jest, Vitest & monorepos.
 
 `testpick` is a test-selection CLI for JavaScript/TypeScript. It looks at what you
 changed (`git diff`) and runs just the tests affected by those changes — turning
